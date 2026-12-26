@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>Library Book</title>
+  </head>
+  <body>
+    <div class="container">
+      <nav>
+        <div class="title">
+          <img src="assets/icon.png" alt="Ryl" />
+          <h1>Ryl Library</h1>
+        </div>
+        <ul id="menu">
+          <li>
+            <a href="#">
+              <i class="fa-regular fa-house"></i>
+            </a>
+            <a href="#" class="menu-text"> Home </a>
+          </li>
+          <li>
+            <a href="#">
+              <i class="fa-solid fa-arrow-up-from-bracket"></i>
+            </a>
+            <a href="#" class="menu-text"> Upload </a>
+          </li>
+          <li>
+            <a href="#">
+              <i class="fa-solid fa-plus"></i>
+            </a>
+            <a href="#" class="menu-text"> Add </a>
+          </li>
+        </ul>
+      </nav>
+
+      <section class="form-section" id="formSection">
+        <form action="" id="formBook">
+          <label for="titleBook">Judul Buku:</label>
+          <input type="text" id="titleBook" name="title"/>
+          <label for="authorBook">Penulis Buku:</label>
+          <input type="text" id="authorBook" name="author_name"/>
+          <label for="genre">Genre Buku:</label>
+          <input type="text" id="genre" name="genre"/>
+          <div class="switch-toogle">
+            <label for="switchBtn" class="toogle-label"></label>
+            <input type="checkbox" id="switchBtn" />
+            <p id="status">Belum dibaca</p>
+          </div>
+          <button type="submit">Simpan</button>
+        </form>
+      </section>
+      <div class="overlay"></div>
+
+      <main>
+        <div id="booksList">
+
+        </div>
+      </main>
+    </div>
+
+    <!-- script javascript -->
+    <script src="script.js"></script>
+  </body>
+</html>
